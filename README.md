@@ -41,7 +41,7 @@ Correlation can show that two series move together, but not that one causes the 
 
 ## Download the report
 
-[Download the full report (PDF)](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
+[Download the full report (PDF)](https://github.com/user-attachments/files/36284132/Research.report.ATM.VS.CASH.pdf)
 
 The report has the full data table, all charts, the method, and a source for every figure.
 
