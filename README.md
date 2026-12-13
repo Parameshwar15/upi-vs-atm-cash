@@ -54,4 +54,4 @@ The report has the full data table, all charts, the method, and a source for eve
 
 ## Author
 
-Parmesh, Hyderabad. Finance and accounting background; this project is independent research.[Research report ATM VS CASH.pdf](https://github.com/user-attachments/files/36284132/Research.report.ATM.VS.CASH.pdf)
+S.Parameshwar, Hyderabad, India. Finance and accounting background; this project is independent research.[Research report ATM VS CASH.pdf](https://github.com/user-attachments/files/36284132/Research.report.ATM.VS.CASH.pdf)
